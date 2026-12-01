@@ -12,3 +12,4 @@ services:
       - "21025:21025/tcp"
     volumes:
       - ./data/starbound:/steamcmd/starbound
+      - ./data/steam:/app/Steam

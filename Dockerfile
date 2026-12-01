@@ -36,11 +36,8 @@ ENV PUID=1000
 # Expose necessary ports
 EXPOSE 21025/tcp
 
-# Define directories to take ownership of
-ENV CHOWN_DIRS="/app,/steamcmd"
-
 # Expose the volumes
-VOLUME [ "/app/.steam", "/steamcmd/starbound" ]
+VOLUME [ "/app/Steam", "/steamcmd/starbound" ]
 
 # Start the server
 CMD [ "bash", "/app/start.sh"]
